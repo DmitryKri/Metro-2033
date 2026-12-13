@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Метро 2033 — путеводитель по постапокалиптическому московскому метрополитену.">
+    <meta name="keywords" content="метро 2033, станция вднх, спарта, ганза, постапокалипсис">
+    <title>МЕТРО 2033 — Хроники Московского Метрополитена</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">
+                <span class="logo__icon">М</span>
+                <span>МЕТРО 2033</span>
+            </div>
+
+            <nav class="nav">
+                <a href="#world" class="nav__link">О мире</a>
+                <a href="#factions" class="nav__link">Группировки</a>
+
+
+                <div class="dropdown">
+                    <button type="button" class="nav__link dropdown__toggle">Связь &#9662;</button>
+                    <div class="dropdown__menu">
+                        <a href="#contacts" class="dropdown__item">Радиосвязь</a>
+                        <button type="button" class="dropdown__item" onclick="document.getElementById('feedbackModal').classList.add('open')">Обратная связь</button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <main>
+        <section class="slider-section">
+            <div class="container">
+                <h1 class="slider-section__title">Ключевые станции</h1>
+                <div class="slider">
+                    <button class="slider__btn" id="prevBtn" aria-label="Назад">&#10094;</button>
+
+                    <div class="slider__content">
+                        <article class="slider__card active">
+                            <img src="1.jpg" alt="Станция ВДНХ" class="slider__img">
+                            <h2>Станция ВДНХ</h2>
+                            <p>Северный форпост человечества, знаменитый своим чаем и стойкими жителями.</p>
+                        </article>
+                        <article class="slider__card">
+                            <img src="2.jpg" alt="Полис" class="slider__img">
+                            <h2>Полис</h2>
+                            <p>Культурная и научная столица метро, хранящая знания довоенного мира.</p>
+                        </article>
+                        <article class="slider__card">
+                            <img src="3.jpg" alt="Библиотека им. Ленина" class="slider__img">
+                            <h2>Библиотека им. Ленина</h2>
+                            <p>Опасная зона на поверхности, где обитают таинственные библиотекари.</p>
+                        </article>
+                    </div>
+
+                    <button class="slider__btn" id="nextBtn" aria-label="Вперёд">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="content-section" id="world">
+            <div class="container">
+                <h2 class="section-title">О мире Метро 2033</h2>
+
+                <div class="feature-row">
+                    <div class="feature-row__media"><img src="4.jpg" alt="Подземные тоннели" class="feature-row__img"></div>
+                    <div class="feature-row__text">
+                        <h3>Выживание под землёй</h3>
+                        <p>После катастрофы 2013 года люди укрылись в тоннелях метро. Каждая станция стала независимым городом со своими законами, валютой в виде патронов и контролем фильтров.</p>
+                    </div>
+                </div>
+
+                <div class="feature-row feature-row--reverse">
+                    <div class="feature-row__media"><img src="5.jpg" alt="Поверхность Москвы" class="feature-row__img"></div>
+                    <div class="feature-row__text">
+                        <h3>Вылазки на поверхность</h3>
+                        <p>Наверху царит ядерная зима, радиация и мутанты. Только опытные сталкеры поднимаются на поверхность за довоенными технологиями, топливом и медикаментами.</p>
+                    </div>
+                </div>
+
+                <div class="feature-row">
+                    <div class="feature-row__media"><img src="8.jpg" alt="Красная Линия" class="feature-row__img"></div>
+                    <div class="feature-row__text">
+                        <h3>Красная Линия</h3>
+                        <p>Могущественное социалистическое государство на Сокольнической ветке. Известна строгой дисциплиной, огромной армией и постоянным противостоянием с соседями за контроль над станциями.</p>
+                    </div>
+                </div>
+
+                <div class="feature-row feature-row--reverse">
+                    <div class="feature-row__media"><img src="9.jpg" alt="Патроны и торговля" class="feature-row__img"></div>
+                    <div class="feature-row__text">
+                        <h3>Патроны вместо денег</h3>
+                        <p>Довоенные армейские патроны калибра 5,45 мм стали главной валютой подземного мира. За них покупают еду, фильтры для противогазов и снаряжение, а в бою тратят только в крайнем случае.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <section class="factions-section" id="factions">
+            <div class="container">
+                <h2 class="section-title">Основные группировки</h2>
+
+                <div class="cards-grid">
+                    <article class="square-card">
+                        <img src="6.jpg" alt="Орден Спарта" class="square-card__img">
+                        <h3>Орден «Спарта»</h3>
+                        <p>Элитные рейнджеры, защищающие метро от угроз извне.</p>
+                    </article>
+                    <article class="square-card">
+                        <img src="7.jpg" alt="Содружество Ганзы" class="square-card__img">
+                        <h3>Содружество Ганзы</h3>
+                        <p>Могущественный торговый союз Кольцевой линии.</p>
+                    </article>
+                    <article class="square-card">
+                        <img src="10.jpg" alt="Конфедерация 1905 года" class="square-card__img">
+                        <h3>Конфедерация 1905 года</h3>
+                        <p>Союз трёх северо-западных станций, славящийся фермами и скотоводством.</p>
+                    </article>
+                    <article class="square-card">
+                        <img src="11.jpg" alt="Арбатская конфедерация" class="square-card__img">
+                        <h3>Арбатская конфедерация</h3>
+                        <p>Объединение станций в центре Москвы под управлением сталкеров.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+
+
+
+    <section class="contact-section" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Радиосвязь со станцией</h2>
+            <p class="section-subtitle">Частота 142.8 МГц • Дежурный пост станции ВДНХ</p>
+
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Сигнал передан на частоту станции ВДНХ!'); this.reset();">
+                <div class="contact-form__row">
+                    <input type="text" placeholder="Ваш позывной" required>
+                    <input type="text" placeholder="Станция отправления" required>
+                </div>
+                <textarea rows="4" placeholder="Текст радиограммы..." required></textarea>
+                <button type="submit" class="contact-form__btn">Передать сигнал в эфир</button>
+            </form>
+        </div>
+    </section>
+
+
+
+    <footer class="footer">
+        <div class="container footer__inner">
+
+            <a href="https://ggsel.net/catalog/metro-2033-redux-2209?utm_source=google&utm_medium=cpc&utm_campaign=metro_2033_redux_keys_by_google_search_catalog_24307902376&utm_term=by&gad_source=1&gad_campaignid=24307902376&gbraid=0AAAABEP5RE3pohYZhoftsa6t_J4cWIK0x&gclid=CjwKCAiA2-7YBhAJEiwAsJQcKe8GhLSfV5GFAEkEh_7Deur4x8_9N04K974zH3X041QRDY7Ir1IUDRoCe54QAvD_BwE&utm_referrer=https%3A%2F%2Fwww.google.com%2F" target="_blank" rel="noopener" class="social-link" aria-label="Купить Metro 2033 Redux в Steam" title="Купить игру в Steam">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1" /><circle cx="20" cy="21" r="1" /><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" /></svg>
+            </a>
+            <button type="button" class="social-link" aria-label="Телефон создателя" title="Телефон для связи с создателем" onclick="document.getElementById('phoneModal').classList.add('open')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+            </button>
+            <a href="https://metro.fandom.com/ru/wiki/Metro_2033" target="_blank" rel="noopener" class="social-link" aria-label="Энциклопедия Метро 2033" title="Вики Метро 2033">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9" /><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5" /><circle cx="12" cy="12" r="2" /><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5" /><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19" /></svg>
+            </a>
+            <a href="https://ru.wikipedia.org/wiki/Metro_2033" target="_blank" rel="noopener" class="social-link" aria-label="Энциклопедия Метро 2033" title="Вики по вселенной">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg>
+            </a>
+        </div>
+    </footer>
+
+
+
+
+    <script>
+        const cards = document.querySelectorAll('.slider__card');
+        let i = 0;
+        const show = n => { cards[i].classList.remove('active'); i = (n + cards.length) % cards.length; cards[i].classList.add('active'); };
+        prevBtn.onclick = () => show(i - 1);
+        nextBtn.onclick = () => show(i + 1);
+    </script>
+
+    <div class="modal-overlay" id="feedbackModal" onclick="if(event.target === this) this.classList.remove('open')">
+        <div class="modal-window">
+            <button type="button" class="modal-close" aria-label="Закрыть" onclick="document.getElementById('feedbackModal').classList.remove('open')">&times;</button>
+            <h2 class="modal-title">Обратная связь</h2>
+            <p class="modal-subtitle">Есть вопросы по проекту или предложения? Напишите нам.</p>
+
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Спасибо! Ваше сообщение отправлено.'); this.reset(); document.getElementById('feedbackModal').classList.remove('open');">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="email" placeholder="Ваш Email" required>
+                <textarea rows="4" placeholder="Ваше сообщение..." required></textarea>
+                <button type="submit" class="contact-form__btn">Отправить сообщение</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="phoneModal" onclick="if(event.target === this) this.classList.remove('open')">
+        <div class="modal-window">
+            <button type="button" class="modal-close" aria-label="Закрыть" onclick="document.getElementById('phoneModal').classList.remove('open')">&times;</button>
+            <h2 class="modal-title">Связь с создателем</h2>
+            <p class="modal-subtitle">Телефон для связи по вопросам проекта:</p>
+            <p class="phone-number">+375 (29) 123-45-67</p>
+        </div>
+    </div>
+
+
+    <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Наверх" title="Вернуться наверх" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script>
+        const topBtn = document.getElementById('scrollTopBtn');
+        window.addEventListener('scroll', () => {
+        topBtn.classList.toggle('visible', window.scrollY > 250);
+        });
+    </script>
+
+
+</body>
+</html>
